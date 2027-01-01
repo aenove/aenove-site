@@ -122,48 +122,4 @@
     } else {
         targets.forEach(function (el) { el.classList.add('is-visible'); });
     }
-
-    /* ---------- 6. Cartes : inclinaison et halo ---------- */
-
-    if (finePointer && !reduced) {
-        document.querySelectorAll('.offre-card').forEach(function (card) {
-            card.addEventListener('pointermove', function (e) {
-                var r = card.getBoundingClientRect();
-                var px = (e.clientX - r.left) / r.width;
-                var py = (e.clientY - r.top) / r.height;
-                card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
-                card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
-                card.style.transform =
-                    'perspective(1400px) rotateY(' + ((px - 0.5) * 5).toFixed(2) + 'deg) ' +
-                    'rotateX(' + ((0.5 - py) * 4).toFixed(2) + 'deg) translateZ(6px)';
-            });
-
-            card.addEventListener('pointerleave', function () {
-                card.style.transform = '';
-            });
-        });
-    }
-
-    /* ---------- 7. Boutons magnétiques ---------- */
-
-    if (finePointer && !reduced) {
-        var magnets = document.querySelectorAll(
-            '.hero-cta, .btn-primary, .btn-secondary, .offre-cta'
-        );
-
-        magnets.forEach(function (btn) {
-            btn.addEventListener('pointermove', function (e) {
-                var r = btn.getBoundingClientRect();
-                var dx = (e.clientX - (r.left + r.width / 2)) / r.width;
-                var dy = (e.clientY - (r.top + r.height / 2)) / r.height;
-                btn.style.transform =
-                    'translate(' + (dx * 9).toFixed(1) + 'px, ' +
-                    (dy * 7).toFixed(1) + 'px)';
-            });
-
-            btn.addEventListener('pointerleave', function () {
-                btn.style.transform = '';
-            });
-        });
-    }
 })();

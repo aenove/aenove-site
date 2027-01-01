@@ -1,0 +1,170 @@
+/* ============================================================
+   ÆNOVE · Page unique publiée après la fin de l'activité
+   S'appuie sur main.css, nav.css, page.css, footer.css et premium.css.
+   ============================================================ */
+
+.page-content {
+    padding: 9rem 0 6rem;
+}
+
+/* L'annonce est le titre de la page */
+.cessation-titre {
+    font-size: clamp(2rem, 4.4vw, 3rem);
+    font-weight: 400;
+    line-height: 1.22;
+    margin-bottom: 2.2rem;
+}
+
+.chapeau {
+    font-size: 1.02rem !important;
+    color: var(--ink) !important;
+}
+
+/* Sections séparées par un filet */
+.page-section + .page-section {
+    border-top: 1px solid var(--rule);
+    padding-top: 2.4rem;
+    margin-top: 2.6rem;
+}
+
+.page-section a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--gold);
+    text-underline-offset: 3px;
+    transition: color var(--ease);
+}
+
+.page-section a:hover {
+    color: var(--gold-deep, #8B7355);
+}
+
+.page-section address {
+    font-family: var(--sans);
+    font-style: normal;
+    font-size: 0.92rem;
+    line-height: 1.75;
+    color: var(--ink);
+    margin: 0.2rem 0 1.1rem;
+    padding-left: 1rem;
+    border-left: 1px solid var(--rule);
+}
+
+/* Encadré de la rétractation */
+.encadre {
+    border-left: 2px solid var(--gold);
+    background: rgba(184, 154, 106, 0.07);
+    padding: 1.1rem 1.3rem;
+    margin: 1.6rem 0;
+}
+
+.encadre p:last-child {
+    margin-bottom: 0;
+}
+
+.lien-fort {
+    font-family: var(--sans);
+    font-size: 0.98rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+}
+
+/* Fiches : mentions légales, responsable du traitement */
+.fiche {
+    display: grid;
+    grid-template-columns: 13rem 1fr;
+    gap: 0.9rem 1.6rem;
+    margin: 0.4rem 0 1.4rem;
+}
+
+.fiche dt {
+    font-family: var(--sans);
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold-deep, #8B7355);
+    padding-top: 0.3rem;
+}
+
+.fiche dd {
+    font-family: var(--sans);
+    font-size: 0.92rem;
+    line-height: 1.75;
+    color: var(--ink-soft);
+}
+
+/* Durées de conservation */
+.tableau {
+    overflow-x: auto;
+    margin: 1rem 0 1.5rem;
+}
+
+.durees {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--sans);
+    font-size: 0.84rem;
+}
+
+.durees th {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+}
+
+.durees td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink-soft);
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+.durees tr:last-child td {
+    border-bottom: none;
+}
+
+.durees tr:nth-child(even) td {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.maj {
+    font-size: 0.82rem !important;
+    font-style: italic;
+    margin-top: 1.6rem;
+}
+
+.footer-copyright {
+    font-family: var(--sans);
+    font-size: 0.65rem;
+    margin-top: 1.5rem;
+    color: rgba(245, 242, 236, 0.18);
+}
+
+@media (max-width: 640px) {
+    .page-content {
+        padding: 7rem 0 4rem;
+    }
+
+    .fiche {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+    }
+
+    .fiche dd {
+        margin-bottom: 0.9rem;
+    }
+
+    .durees {
+        font-size: 0.78rem;
+    }
+
+    .durees th,
+    .durees td {
+        padding: 0.6rem 0.7rem;
+    }
+}

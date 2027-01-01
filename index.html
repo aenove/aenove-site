@@ -3,16 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ÆNOVE · Conseil en investissements financiers indépendant, Pays Basque</title>
-  <meta name="description" content="Conseil en investissements financiers indépendant, rémunéré uniquement par vos honoraires. Basé à Ustaritz, au Pays Basque. Premier appel découverte gratuit de 20 minutes." />
-  <meta name="keywords" content="conseiller en investissements financiers, CIF indépendant, honoraires, Ustaritz, Pays Basque, ÆNOVE" />
+  <title>ÆNOVE · Fin de l'activité de conseil</title>
+  <meta name="description" content="L'activité de conseil en investissements financiers d'ÆNOVE a pris fin le 30 décembre 2026. Informations pour les anciens clients, mentions légales et données personnelles." />
   <link rel="canonical" href="https://aenove.fr/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:site_name" content="ÆNOVE" />
   <meta property="og:url" content="https://aenove.fr/" />
-  <meta property="og:title" content="ÆNOVE · Conseil en investissements financiers indépendant" />
-  <meta property="og:description" content="Un conseil rémunéré uniquement par vos honoraires, à prix fixe et connu d'avance. Basé à Ustaritz, au Pays Basque." />
+  <meta property="og:title" content="ÆNOVE · Fin de l'activité de conseil" />
+  <meta property="og:description" content="L'activité de conseil en investissements financiers d'ÆNOVE a pris fin le 30 décembre 2026. Informations pour les anciens clients." />
   <meta name="google-site-verification" content="CHaQVClchQ-leE1bo1ntJhdWbZhL7afkf-gVmS_LMRA" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,663 +19,107 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="stylesheet" href="styles/main.css" />
   <link rel="stylesheet" href="styles/nav.css" />
+  <link rel="stylesheet" href="styles/page.css" />
   <link rel="stylesheet" href="styles/footer.css" />
-  <link rel="stylesheet" href="styles/home.css" />
   <link rel="stylesheet" href="styles/premium.css" />
-  <link rel="stylesheet" href="styles/accueil.css" />
-  <script defer src="scripts/popup.js"></script>
+  <link rel="stylesheet" href="styles/cessation.css" />
   <script defer src="scripts/premium.js"></script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FinancialService",
-    "name": "ÆNOVE",
-    "description": "Conseil en investissements financiers indépendant, rémunéré uniquement par les honoraires de ses clients.",
-    "url": "https://aenove.fr/",
-    "email": "contact@aenove.fr",
-    "telephone": "+33649659614",
-    "priceRange": "190 € à 890 €",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "153 chemin Etxehasia",
-      "postalCode": "64480",
-      "addressLocality": "Ustaritz",
-      "addressRegion": "Nouvelle-Aquitaine",
-      "addressCountry": "FR"
-    },
-    "areaServed": ["Pays Basque", "France"],
-    "founder": {
-      "@type": "Person",
-      "name": "Matthieu Skendzic",
-      "jobTitle": "Conseiller en investissements financiers"
-    },
-    "sameAs": [
-      "https://aenove.substack.com",
-      "https://zeroretro.fr/cif/aenove-ustaritz"
-    ]
-  }
-  </script>
 </head>
-<body>
+<body class="page-inner">
 
   <div class="progress" aria-hidden="true"></div>
   <div class="grain" aria-hidden="true"></div>
 
-  <!-- NAV -->
   <nav>
-    <a href="#hero" class="nav-logo">Æ<span>NOVE</span></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#accompagnement">Accompagnement</a></li>
-      <li><a href="#ateliers">Ateliers</a></li>
-      <li><a href="#entreprise">Entreprise</a></li>
-      <li><a href="#matthieu">À propos</a></li>
-      <li><a href="#analyses">Analyses</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li class="nav-cta-item"><a href="https://calendly.com/contact-aenove" target="_blank" rel="noopener" class="nav-cta">Appel découverte</a></li>
-    </ul>
+    <a href="/" class="nav-logo" aria-label="ÆNOVE">Æ<span>NOVE</span></a>
   </nav>
 
-  <!-- HERO -->
-  <section id="hero">
-
-    <!-- Rose des vents — l'instrument de navigation, gravé en trois plans -->
-    <div class="rose-stage" aria-hidden="true">
-      <div class="rose-depth">
-
-        <div class="rose-layer rose-far">
-          <svg viewBox="-20 -20 440 440" xmlns="http://www.w3.org/2000/svg" fill="none">
-            <circle class="rose-draw" cx="200" cy="200" r="178" stroke="var(--gold)" stroke-width="0.6" opacity="0.30"/>
-            <g class="rose-ring">
-              <circle class="rose-draw" cx="200" cy="200" r="166" stroke="var(--gold)" stroke-width="0.6" opacity="0.35"/>
-              <circle class="rose-draw" cx="200" cy="200" r="152" stroke="var(--gold)" stroke-width="0.6" opacity="0.35"/>
-            </g>
-            <g class="rose-fade"><g class="rose-ticks" id="rose-ticks"></g></g>
-          </svg>
-        </div>
-
-        <div class="rose-layer rose-mid">
-          <svg viewBox="-20 -20 440 440" xmlns="http://www.w3.org/2000/svg">
-            <g class="rose-fade">
-              <!-- Points secondaires -->
-              <g fill="var(--gold)" opacity="0.13">
-                <polygon points="263.6,136.4 218,200 200,200 200,182"/>
-                <polygon points="263.6,263.6 200,218 200,200 218,200"/>
-                <polygon points="136.4,263.6 182,200 200,200 200,218"/>
-                <polygon points="136.4,136.4 200,182 200,200 182,200"/>
-              </g>
-              <!-- Points cardinaux : deux versants, l'un dans l'ombre -->
-              <g>
-                <polygon points="200,62 217,183 200,200" fill="var(--gold)" opacity="0.30"/>
-                <polygon points="200,62 183,183 200,200" fill="var(--ink)" opacity="0.13"/>
-                <polygon points="338,200 217,217 200,200" fill="var(--gold)" opacity="0.30"/>
-                <polygon points="338,200 217,183 200,200" fill="var(--ink)" opacity="0.13"/>
-                <polygon points="200,338 183,217 200,200" fill="var(--gold)" opacity="0.30"/>
-                <polygon points="200,338 217,217 200,200" fill="var(--ink)" opacity="0.13"/>
-                <polygon points="62,200 183,183 200,200" fill="var(--gold)" opacity="0.30"/>
-                <polygon points="62,200 183,217 200,200" fill="var(--ink)" opacity="0.13"/>
-              </g>
-              <g stroke="var(--gold)" stroke-width="0.5" opacity="0.45" fill="none">
-                <polygon points="200,62 217,183 200,200 183,183"/>
-                <polygon points="338,200 217,217 200,200 217,183"/>
-                <polygon points="200,338 183,217 200,200 217,217"/>
-                <polygon points="62,200 183,183 200,200 183,217"/>
-              </g>
-            </g>
-          </svg>
-        </div>
-
-        <div class="rose-layer rose-near">
-          <svg viewBox="-20 -20 440 440" xmlns="http://www.w3.org/2000/svg">
-            <g class="rose-fade">
-              <circle cx="200" cy="200" r="26" fill="none" stroke="var(--gold)" stroke-width="0.7" opacity="0.5"/>
-              <circle cx="200" cy="200" r="2.5" fill="var(--gold)" opacity="0.7"/>
-              <g font-family="Cormorant Garamond, Georgia, serif" font-size="19"
-                 fill="var(--gold)" opacity="0.55" text-anchor="middle">
-                <text x="200" y="-2">N</text>
-                <text x="406" y="207">E</text>
-                <text x="200" y="415">S</text>
-                <text x="-6" y="207">O</text>
-              </g>
-            </g>
-          </svg>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="hero-inner">
-      <p class="hero-eyebrow">Conseil en Investissements Financiers · Pays Basque</p>
-      <h1 class="hero-logo">ÆNOVE</h1>
-      <p class="hero-subtitle">Finance &amp; Stratégie</p>
-      <span class="hero-rule"></span>
-      <p class="hero-tagline">
-        Un conseil de qualité, indépendant et sans conflit d'intérêts,<br>
-        accessible à tous, quelle que soit votre situation.
-      </p>
-      <div class="hero-actions">
-        <a href="https://calendly.com/contact-aenove" target="_blank" rel="noopener" class="hero-cta">Réserver un appel découverte</a>
-        <a href="#accompagnement" class="hero-cta hero-cta--secondaire">Découvrir l'accompagnement</a>
-      </div>
-      <p class="hero-note">20 minutes en visio, gratuit et sans engagement.</p>
-    </div>
-
-    <div class="scroll-hint" aria-hidden="true">
-      Cap au sud
-      <span></span>
-    </div>
-  </section>
-
-  <!-- PHILOSOPHIE -->
-  <section id="philosophie">
-    <div class="container">
-      <p class="section-label">Notre philosophie</p>
-      <h2 class="section-title" data-reveal>Le conseil de qualité<br>n'est pas un privilège.</h2>
-      <div class="philo-grid">
-        <div class="philo-text" data-reveal>
-          <p>ÆNOVE est né d'une conviction simple : les stratégies solides, les analyses rigoureuses et les conseils éclairés dont bénéficient les personnes fortunées, vous y avez droit aussi.</p>
-          <p>Dans un contexte où les retraites sont incertaines, où l'inflation érode l'épargne dormante et où l'instabilité politique redessine les règles du jeu économique, prendre en main sa situation financière n'est plus une option. C'est une nécessité.</p>
-          <p>ÆNOVE ne vend pas de produits financiers. ÆNOVE ne perçoit pas de commission. Le seul intérêt ici, c'est le vôtre.</p>
-        </div>
-        <div class="philo-pillars" data-reveal>
-          <div class="pillar">
-            <div class="pillar-num">I</div>
-            <div>
-              <div class="pillar-title">Qualité</div>
-              <p class="pillar-desc">Une sélection rigoureuse, fondée sur l'analyse : des instruments financiers solides, choisis pour durer et adaptés à votre situation.</p>
-            </div>
-          </div>
-          <div class="pillar">
-            <div class="pillar-num">II</div>
-            <div>
-              <div class="pillar-title">Clarté</div>
-              <p class="pillar-desc">Rendre lisible ce qui est complexe, sans simplisme.</p>
-            </div>
-          </div>
-          <div class="pillar">
-            <div class="pillar-num">III</div>
-            <div>
-              <div class="pillar-title">Accessibilité</div>
-              <p class="pillar-desc">Tarification juste, conseil adapté à chaque situation, sans barrière à l'entrée.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ACCOMPAGNEMENT -->
-  <section id="accompagnement">
-    <span id="offres" aria-hidden="true"></span>
-    <div class="container">
-      <p class="section-label">Accompagnement</p>
-      <h2 class="section-title" data-reveal>Cinq prestations,<br>une même exigence.</h2>
-      <p class="section-lead" data-reveal data-delay="1">Chaque prestation a un rôle précis et un prix fixe, connu d'avance. Pour savoir laquelle vous correspond, commencez par l'appel découverte.</p>
-
-      <div class="appel-decouverte" data-reveal>
-        <div class="appel-texte">
-          <p class="offre-tag">Premier pas · Gratuit</p>
-          <h3 class="appel-titre">L'appel découverte</h3>
-          <p class="appel-desc">Vingt minutes en visio, sans engagement. Vous me présentez votre situation et ce que vous cherchez ; je vous indique la prestation qui y répond, ou je vous dis franchement si aucune ne vous est utile. Le conseil en investissement vient ensuite, dans le cadre de la prestation choisie.</p>
-        </div>
-        <a href="https://calendly.com/contact-aenove" target="_blank" rel="noopener" class="offre-cta appel-cta">Réserver mon appel</a>
-      </div>
-
-      <p class="offres-groupe" data-reveal>Trois portes d'entrée</p>
-      <div class="offres-grid offres-grid--trois">
-
-        <div class="offre-card" data-reveal data-delay="1">
-          <p class="offre-tag">Diagnostic</p>
-          <h3 class="offre-name">Séance<br>Boussole</h3>
-          <div class="offre-price"><sup>€</sup>190</div>
-          <p class="offre-duration">Séance unique · 60 minutes</p>
-          <p class="offre-desc">Avant de savoir où placer votre argent, il faut savoir combien vous pouvez réellement investir. En une heure, on passe en revue revenus, charges, dépenses et épargne, pour chiffrer votre capacité d'investissement et les leviers pour la dégager.</p>
-          <ul class="offre-features">
-            <li>Votre situation financière passée en revue dans sa globalité</li>
-            <li>Trois leviers prioritaires, classés par ordre d'impact</li>
-            <li>Une synthèse d'une page sous 48&nbsp;h</li>
-            <li>Une prestation autonome, sans engagement pour la suite</li>
-          </ul>
-          <span class="offre-badge">Hors conseil en investissement</span>
-          <a href="https://calendly.com/contact-aenove" target="_blank" rel="noopener" class="offre-cta">Réserver l'appel gratuit</a>
-        </div>
-
-        <div class="offre-card" data-reveal data-delay="2">
-          <p class="offre-tag">Une question précise</p>
-          <h3 class="offre-name">Conseil<br>ciblé</h3>
-          <div class="offre-price"><sup>€</sup>290</div>
-          <p class="offre-duration">Séance unique · 60 minutes</p>
-          <p class="offre-desc">Où placer une prime, comment investir chaque mois, votre PEA est-il bien construit&nbsp;? Une question d'investissement précise mérite une réponse précise : une recommandation personnalisée, dans le cadre complet du conseil réglementé.</p>
-          <ul class="offre-features">
-            <li>Un questionnaire en ligne avant la séance</li>
-            <li>Une séance de 60 minutes pour analyser et répondre</li>
-            <li>Une feuille de route et sa déclaration d'adéquation sous 48&nbsp;h</li>
-            <li>Un besoin plus large&nbsp;? Passage au Conseil Sur Mesure avant la séance, sans frais</li>
-          </ul>
-          <a href="https://calendly.com/contact-aenove" target="_blank" rel="noopener" class="offre-cta">Réserver l'appel gratuit</a>
-        </div>
-
-        <div class="offre-card" data-reveal data-delay="3">
-          <p class="offre-tag">Conseil complet</p>
-          <h3 class="offre-name">Conseil<br>Sur Mesure</h3>
-          <div class="offre-price"><sup>€</sup>890</div>
-          <p class="offre-duration">Deux séances · Foyer inclus</p>
-          <p class="offre-desc">Un conseil en investissement complet et personnalisé, pour votre foyer. On définit ensemble votre horizon, votre tolérance au risque et vos objectifs, puis nous construisons une stratégie adaptée, avec toute la rigueur réglementaire du cadre CIF.</p>
-          <ul class="offre-features">
-            <li>Définition de votre profil et de vos objectifs</li>
-            <li>Allocation, enveloppes adaptées et feuille de route priorisée</li>
-            <li>Compte-rendu complet et déclaration d'adéquation sous 48&nbsp;h</li>
-            <li>Réglé en trois temps, libre de s'arrêter après la première séance (297&nbsp;€)</li>
-          </ul>
-          <span class="offre-badge">Appel découverte gratuit recommandé</span>
-          <a href="https://calendly.com/contact-aenove" target="_blank" rel="noopener" class="offre-cta">Réserver l'appel gratuit</a>
-        </div>
-
-      </div>
-
-      <p class="offres-groupe" data-reveal>Deux niveaux de suivi</p>
-      <div class="offres-grid">
-
-        <div class="offre-card" data-reveal data-delay="1">
-          <p class="offre-tag">Suivi annuel</p>
-          <h3 class="offre-name">Cap<br>Essentiel</h3>
-          <div class="offre-price"><sup>€</sup>290<span style="font-size:1rem;color:rgba(245,242,236,0.35)">/an</span></div>
-          <p class="offre-duration">Abonnement · Une revue par an</p>
-          <p class="offre-desc">Un rendez-vous par an pour vérifier que votre stratégie tient le cap, ajuster ce qui doit l'être et garder un dossier à jour.</p>
-          <ul class="offre-features">
-            <li>Une revue annuelle de 60 minutes</li>
-            <li>Une déclaration d'adéquation mise à jour</li>
-            <li>Deux questions écrites dans l'année, réponse sous 5 jours ouvrés</li>
-            <li>Réglé à la signature, puis à chaque date anniversaire</li>
-          </ul>
-          <span class="offre-badge">De 30&nbsp;000 à 70&nbsp;000&nbsp;€ placés</span>
-          <a href="#contact" class="offre-cta">Me contacter</a>
-        </div>
-
-        <div class="offre-card" data-reveal data-delay="2">
-          <p class="offre-tag">Accompagnement annuel</p>
-          <h3 class="offre-name">Cap<br>&amp; Suivi</h3>
-          <div class="offre-price"><sup>€</sup>690<span style="font-size:1rem;color:rgba(245,242,236,0.35)">/an</span></div>
-          <p class="offre-duration">Abonnement · Accès prioritaire</p>
-          <p class="offre-desc">Pour ne pas rester seul face à l'évolution de vos investissements. Un regard expert, deux fois par an, et une ligne ouverte pour vos questions.</p>
-          <ul class="offre-features">
-            <li>Deux séances de suivi de 60 minutes par an</li>
-            <li>Six échanges écrits, réponse sous 5 jours ouvrés</li>
-            <li>Révision de la feuille de route et de l'adéquation</li>
-            <li>Réglé en une fois ou en trois échéances de 230&nbsp;€</li>
-          </ul>
-          <span class="offre-badge">Au-delà de 70&nbsp;000&nbsp;€ placés · après un Conseil Sur Mesure</span>
-          <a href="#contact" class="offre-cta">Me contacter</a>
-        </div>
-
-      </div>
-      <p class="offres-note" data-reveal>Sous 30&nbsp;000&nbsp;€ placés, je ne vous proposerai pas d'abonnement : il coûterait plus de 1&nbsp;% par an. Vous revenez par un Conseil ciblé quand un événement le justifie. Le Cap Essentiel prolonge un Conseil ciblé ou un Conseil Sur Mesure, le Cap &amp; Suivi un Conseil Sur Mesure. Le montant placé s'entend des enveloppes couvertes par votre feuille de route, versements prévus sur douze mois compris.</p>
-
-      <div class="independance" data-reveal>
-        <a class="independance-sceau" href="https://zeroretro.fr/verification/aenove-ustaritz" target="_blank" rel="noopener" aria-label="Vérifier l'attestation zéro rétro d'ÆNOVE sur ZeroRetro (nouvel onglet)">
-          <img src="https://zeroretro.fr/badge/aenove-ustaritz.svg?format=sceau" alt="Badge ZeroRetro : zéro rétro attesté, ÆNOVE" width="200" height="200" loading="lazy" />
-        </a>
-        <div class="independance-texte">
-          <p class="offre-tag">Indépendance</p>
-          <h3 class="independance-titre">Rémunéré uniquement par vous</h3>
-          <p>Aucune commission, aucune rétrocession : vos honoraires sont ma seule rémunération, et c'est ce qui me permet de vous conseiller sans arrière-pensée. Cet engagement fait l'objet d'une attestation signée, publiée sur ZeroRetro, un annuaire indépendant de conseillers rémunérés uniquement par leurs clients. Le sceau ouvre la page de vérification.</p>
-        </div>
-      </div>
-
-      <p class="offres-groupe" data-reveal>Offrir</p>
-      <div class="offres-grid offres-grid--une">
-
-        <div class="offre-card offre-card--compacte offre-card--horizontale" data-reveal data-delay="1">
-          <div class="offre-horizontale-texte">
-            <p class="offre-tag">Carte cadeau</p>
-            <h3 class="offre-name">Offrir un cap</h3>
-            <p class="offre-desc">Une Séance Boussole à offrir à un proche majeur, valable 12 mois. Ce qui se dit en séance reste entre lui et ÆNOVE.</p>
-          </div>
-          <div class="offre-horizontale-action">
-            <div class="offre-price"><sup>€</sup>190</div>
-            <a href="#contact" class="offre-cta">Offrir une séance</a>
-          </div>
-        </div>
-
-      </div>
-
-      <p class="offres-mentions">Tarifs nets, TVA non applicable (article 293 B du CGI). Investir comporte un risque de perte en capital. Le Conseil ciblé, le Conseil Sur Mesure, le Cap Essentiel et le Cap &amp; Suivi sont des prestations de conseil en investissements financiers, exercées sous le statut de CIF (ORIAS n° 26003570). La Séance Boussole est un diagnostic budgétaire et financier : elle ne constitue pas un conseil en investissement au sens de l'article L.541-1 du Code monétaire et financier et n'est pas exercée sous ce statut. L'appel découverte est un échange préalable gratuit, sans recommandation personnalisée.</p>
-    </div>
-  </section>
-
-  <!-- ATELIERS ET ENTREPRISE : chantiers en préparation -->
-  <section id="chantiers">
-    <div class="container">
-      <p class="section-label">En préparation</p>
-      <h2 class="section-title" data-reveal>Deux chantiers<br>en cours.</h2>
-      <div class="chantiers-grid">
-
-        <div class="chantier" id="ateliers" data-reveal data-delay="1">
-          <p class="chantier-label">Ateliers</p>
-          <h3 class="chantier-titre">Comprendre à plusieurs</h3>
-          <span class="chantier-statut">En préparation</span>
-          <p>Des ateliers collectifs d'information financière, sans jargon et sans produit à vendre, sont en préparation. Thèmes, formats et tarifs seront publiés ici dès qu'ils seront prêts.</p>
-          <p>Vous aimeriez y participer, ou en accueillir un dans votre entreprise, votre association ou votre CSE ? Écrivez-moi, je vous préviendrai en priorité.</p>
-          <a href="#contact" class="chantier-lien">Me contacter</a>
-        </div>
-
-        <div class="chantier" id="entreprise" data-reveal data-delay="2">
-          <p class="chantier-label">Entreprise</p>
-          <h3 class="chantier-titre">Haut de bilan</h3>
-          <span class="chantier-statut">En préparation</span>
-          <p>Un accompagnement des dirigeants sur les questions de haut de bilan est en cours de construction. Son contenu et ses conditions seront présentés ici une fois le dispositif finalisé.</p>
-          <p>Vous dirigez une entreprise et souhaitez être informé de son lancement ? Écrivez-moi.</p>
-          <a href="#contact" class="chantier-lien">Me contacter</a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- MATTHIEU -->
-  <section id="matthieu">
-    <div class="container">
-      <p class="section-label">À propos</p>
-      <h2 class="section-title" data-reveal>Un conseiller<br>différent.</h2>
-      <div class="matthieu-grid">
-        <div class="matthieu-portrait" data-reveal style="padding:0; overflow:hidden;">
-            <img src="photo.webp" alt="Matthieu Skendzic, fondateur d'ÆNOVE" style="width: 100%; height: 100%; object-fit: cover; object-position: center top;">
-        </div>
-        <div class="matthieu-content" data-reveal>
-          <p>Je suis Matthieu, conseiller en investissements financiers, membre de la CNCEF. Mais ce qui définit mon approche du conseil, c'est peut-être mon autre métier : éducateur spécialisé.</p>
-          <p><em>Expliquer clairement, s'adapter à chaque personne</em> : ce sont des compétences que j'ai forgées au contact des gens. Et il y a un fil conducteur entre les deux métiers : l'éducation spécialisée cherche à rendre les personnes autonomes. C'est exactement ce que je vise en tant que CIF : non pas créer une dépendance au conseil, mais vous donner les clés pour comprendre, décider et agir.</p>
-          <p>Chez ÆNOVE, je suis rémunéré uniquement par mes clients, jamais par les produits que je recommande. Pas de commission, pas de conflit d'intérêts : mon seul intérêt, c'est le vôtre.</p>
-          <p>Que vous ayez 100 € à investir chaque mois ou un patrimoine à réorganiser, vous méritez le même niveau d'attention et de rigueur.</p>
-          <div class="certif-list">
-            <span class="certif-item">CIF</span>
-            <span class="certif-item">CNCEF</span>
-            <span class="certif-item">AMF</span>
-            <span class="certif-item">ORIAS 26003570</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ANALYSES -->
-  <section id="analyses" style="background: var(--ink);">
+  <main class="page-content">
     <div class="container">
 
-      <!-- En-tête -->
-      <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:3rem; flex-wrap:wrap; gap:1rem;">
-        <div>
-          <p class="section-label" style="color: var(--gold-light);">Analyses &amp; Réflexions</p>
-          <h2 class="section-title" data-reveal style="color: var(--cream);">Des idées, pas<br>des opinions.</h2>
-          <p style="font-family:var(--sans); font-size:0.88rem; color:rgba(245,242,236,0.5); margin-top:0.5rem;">
-            Marchés, macroéconomie, épargne, psychologie en investissement.
-          </p>
+      <p class="page-eyebrow">Fin d'activité</p>
+      <h1 class="page-title cessation-titre">L'activité de conseil en investissements financiers d'ÆNOVE a pris fin le 30&nbsp;décembre&nbsp;2026.</h1>
+
+      <section class="page-section cessation-annonce" aria-label="Annonce">
+        <p class="chapeau">ÆNOVE ne propose plus aucune prestation, n'accepte plus de nouveaux clients et ne délivre plus de conseil personnalisé.</p>
+        <p>Pour trouver un conseiller en investissements financiers, vous pouvez consulter le registre de l'Orias sur <a href="https://www.orias.fr" target="_blank" rel="noopener">orias.fr</a>.</p>
+      </section>
+
+      <section class="page-section" id="anciens-clients" aria-labelledby="titre-clients">
+        <h2 id="titre-clients">Vous avez été client</h2>
+        <p>Votre dossier est conservé pendant cinq ans après la fin de votre contrat. Pour en obtenir une copie, poser une question ou adresser une réclamation, écrivez à <a href="mailto:contact@aenove.fr">contact@aenove.fr</a> ou par courrier&nbsp;:</p>
+        <address>ÆNOVE, Matthieu Skendzic<br>153 chemin Etxehasia<br>64480 Ustaritz</address>
+        <p>Vous recevez un accusé de réception sous dix jours ouvrables, puis une réponse sous deux mois.</p>
+
+        <div class="encadre">
+          <p>Vous avez conclu un contrat à distance il y a moins de quatorze jours&nbsp;? Vous pouvez exercer votre droit de rétractation en ligne.</p>
+          <p><a class="lien-fort" href="/renoncer">Renoncer au contrat ici</a></p>
         </div>
-        <a href="https://aenove.substack.com" target="_blank" rel="noopener" style="display:inline-block; font-family:var(--sans); font-size:0.76rem; font-weight:400; letter-spacing:0.18em; text-transform:uppercase; color:var(--ink); background:var(--gold); text-decoration:none; padding:1rem 2rem; white-space:nowrap; flex-shrink:0;">
-          S'abonner
-        </a>
-      </div>
 
-      <!-- Dernier article mis en avant -->
-      <div id="featured-article" style="display:none; margin-bottom:2.5rem;">
-        <a id="featured-link" href="#" target="_blank" rel="noopener" style="display:block; text-decoration:none; border:1px solid rgba(255,255,255,0.1); transition:border-color 0.4s ease; background:rgba(255,255,255,0.03); overflow:hidden;">
-          <div id="featured-thumbnail" style="display:none; width:100%; aspect-ratio:16/7; overflow:hidden;">
-            <img id="featured-img" src="" alt="" style="width:100%; height:100%; object-fit:cover; display:block; opacity:0.85; transition:opacity 0.4s ease;" />
-          </div>
-          <div style="padding:2.5rem;">
-            <p style="font-family:var(--sans); font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:0.8rem;">Dernière publication</p>
-            <h3 id="featured-title" style="font-family:var(--serif); font-size:clamp(1.4rem,3vw,2rem); font-weight:400; color:var(--cream); line-height:1.3; margin-bottom:1rem;"></h3>
-            <p id="featured-date" style="font-family:var(--sans); font-size:0.78rem; color:rgba(245,242,236,0.35); margin-bottom:1rem;"></p>
-            <p id="featured-excerpt" style="font-family:var(--sans); font-size:0.9rem; color:rgba(245,242,236,0.6); line-height:1.8; margin-bottom:1.5rem;"></p>
-            <span style="font-family:var(--sans); font-size:0.76rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold);">Lire l'article →</span>
-          </div>
-        </a>
-      </div>
+        <p>Si le désaccord persiste après votre réclamation, vous pouvez saisir gratuitement le médiateur de l'AMF, en ligne sur <a href="https://www.amf-france.org" target="_blank" rel="noopener">amf-france.org</a> (rubrique «&nbsp;Le Médiateur&nbsp;») ou par courrier&nbsp;:</p>
+        <address>Médiateur de l'AMF<br>17 place de la Bourse<br>75082 Paris Cedex 02</address>
+      </section>
 
-      <!-- Historique des articles -->
-      <div id="articles-list" style="display:none;">
-        <p style="font-family:var(--sans); font-size:0.68rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(245,242,236,0.3); margin-bottom:1.2rem; padding-bottom:0.8rem; border-bottom:1px solid rgba(255,255,255,0.07);">Articles précédents</p>
-        <div id="articles-grid" style="display:flex; flex-direction:column; gap:0;"></div>
-      </div>
+      <section class="page-section" id="articles" aria-labelledby="titre-articles">
+        <h2 id="titre-articles">Les articles</h2>
+        <p>Les articles publiés en 2026 restent lisibles sur <a href="https://aenove.substack.com" target="_blank" rel="noopener">aenove.substack.com</a>. Ils constituent une information générale, valable à la date de leur publication, et ne sont plus mis à jour.</p>
+      </section>
 
-      <!-- État de chargement -->
-      <div id="articles-loading" style="text-align:center; padding:3rem 0;">
-        <p style="font-family:var(--sans); font-size:0.85rem; color:rgba(245,242,236,0.3);">Chargement des articles…</p>
-      </div>
+      <section class="page-section" id="mentions-legales" aria-labelledby="titre-mentions">
+        <h2 id="titre-mentions">Mentions légales</h2>
+        <dl class="fiche">
+          <dt>Éditeur</dt>
+          <dd>Matthieu Skendzic, entrepreneur individuel, nom commercial ÆNOVE<br>
+            SIRET 994 150 506 00016<br>
+            153 chemin Etxehasia, 64480 Ustaritz<br>
+            <a href="mailto:contact@aenove.fr">contact@aenove.fr</a> · <a href="tel:+33649659614">06 49 65 96 14</a></dd>
+          <dt>Directeur de la publication</dt>
+          <dd>Matthieu Skendzic</dd>
+          <dt>Hébergeur</dt>
+          <dd>Netlify, Inc.<br>
+            101 2nd Street, San Francisco, CA 94105, États-Unis</dd>
+        </dl>
+      </section>
 
-      <!-- État erreur -->
-      <div id="articles-error" style="display:none; text-align:center; padding:2rem 0;">
-        <p style="font-family:var(--sans); font-size:0.85rem; color:rgba(245,242,236,0.3);">
-          Retrouvez les analyses sur <a href="https://aenove.substack.com" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:none;">aenove.substack.com</a>
-        </p>
-      </div>
+      <section class="page-section" id="donnees-personnelles" aria-labelledby="titre-donnees">
+        <h2 id="titre-donnees">Données personnelles</h2>
+        <dl class="fiche">
+          <dt>Responsable du traitement</dt>
+          <dd>Matthieu Skendzic (ÆNOVE), 153 chemin Etxehasia, 64480 Ustaritz, <a href="mailto:contact@aenove.fr">contact@aenove.fr</a></dd>
+        </dl>
+        <p>Depuis la fin de l'activité, le seul formulaire du site est celui de la rétractation. Les données déjà détenues sur les anciens clients et sur les personnes qui ont pris contact avec ÆNOVE sont conservées pour respecter les obligations légales et répondre à leurs demandes, puis supprimées au terme des durées suivantes.</p>
+        <div class="tableau">
+          <table class="durees">
+            <thead>
+              <tr><th scope="col">Données</th><th scope="col">Durée de conservation</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Dossiers clients</td><td>Cinq ans après la fin du contrat</td></tr>
+              <tr><td>Documents relatifs à la lutte contre le blanchiment de capitaux</td><td>Cinq ans après la fin de la relation d'affaires</td></tr>
+              <tr><td>Pièces comptables</td><td>Dix ans</td></tr>
+              <tr><td>Demandes de résiliation et de rétractation</td><td>La même durée que le dossier client concerné</td></tr>
+              <tr><td>Échanges avec des personnes qui ne sont pas devenues clientes</td><td>Trois ans à compter du dernier contact</td></tr>
+              <tr><td>Données de prise de rendez-vous</td><td>Trois ans</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Ces données ne sont ni cédées ni revendues. Elles sont traitées par les prestataires techniques d'ÆNOVE (Netlify pour l'hébergement du site et la réception du formulaire, la messagerie professionnelle, l'outil de facturation) et peuvent être communiquées aux autorités compétentes lorsque la loi l'exige. Netlify étant établi aux États-Unis, ce transfert est encadré par le EU-US Data Privacy Framework.</p>
+        <p>Vous disposez d'un droit d'accès, de rectification, d'effacement (sous réserve des obligations légales de conservation), de limitation, d'opposition et de portabilité. Pour les exercer, écrivez à <a href="mailto:contact@aenove.fr">contact@aenove.fr</a> ou à l'adresse ci-dessus&nbsp;; une réponse vous est apportée sous un mois. Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL sur <a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>.</p>
+        <p>Le site n'utilise aucun cookie ni traceur. Les polices de caractères sont chargées depuis Google Fonts&nbsp;: comme pour toute ressource hébergée par un tiers, leur affichage transmet à Google l'adresse IP du visiteur, nécessaire à l'envoi des polices.</p>
+        <p class="maj">Dernière mise à jour&nbsp;: 1<sup>er</sup>&nbsp;janvier&nbsp;2027.</p>
+      </section>
 
     </div>
-  </section>
+  </main>
 
-  <script>
-  (function() {
-    // Deux sources pour les articles, essayées dans l'ordre :
-    // 1. le flux Substack relayé par Netlify (voir le fichier _redirects) ;
-    // 2. en secours, le service externe rss2json.
-    var SOURCE_NETLIFY = '/flux-analyses';
-    var SOURCE_SECOURS = 'https://api.rss2json.com/v1/api.json?rss_url=' +
-                         encodeURIComponent('https://aenove.substack.com/feed');
-    var MAX_ARTICLES = 10;
-
-    function avecDelai(url, ms) {
-      if (!window.AbortController) return fetch(url);
-      var ctrl = new AbortController();
-      var t = setTimeout(function () { ctrl.abort(); }, ms);
-      return fetch(url, { signal: ctrl.signal }).finally(function () { clearTimeout(t); });
-    }
-
-    function texteDe(parent, tag) {
-      var el = parent.getElementsByTagName(tag)[0];
-      return el ? (el.textContent || '').trim() : '';
-    }
-
-    function depuisNetlify() {
-      return avecDelai(SOURCE_NETLIFY, 8000)
-        .then(function (r) {
-          if (!r.ok) throw new Error('HTTP ' + r.status);
-          return r.text();
-        })
-        .then(function (xml) {
-          var doc = new DOMParser().parseFromString(xml, 'text/xml');
-          if (doc.getElementsByTagName('parsererror').length) throw new Error('flux illisible');
-          var noeuds = doc.getElementsByTagName('item');
-          var items = [];
-          for (var i = 0; i < noeuds.length; i++) {
-            var n = noeuds[i];
-            var encl = n.getElementsByTagName('enclosure')[0];
-            items.push({
-              title: texteDe(n, 'title'),
-              link: texteDe(n, 'link'),
-              pubDate: texteDe(n, 'pubDate'),
-              description: texteDe(n, 'description') || texteDe(n, 'content:encoded'),
-              thumbnail: encl ? encl.getAttribute('url') : ''
-            });
-          }
-          if (!items.length) throw new Error('aucun article');
-          return items;
-        });
-    }
-
-    function depuisSecours() {
-      return avecDelai(SOURCE_SECOURS, 8000)
-        .then(function (r) { return r.json(); })
-        .then(function (data) {
-          if (data.status !== 'ok' || !data.items || !data.items.length) {
-            throw new Error(data.message || 'aucun article');
-          }
-          return data.items.map(function (it) {
-            return {
-              title: it.title,
-              link: it.link,
-              pubDate: it.pubDate,
-              description: it.description || it.content || '',
-              thumbnail: it.thumbnail || (it.enclosure && it.enclosure.link) || ''
-            };
-          });
-        });
-    }
-
-    function formatDate(dateStr) {
-      var d = new Date(dateStr.replace(' ', 'T'));
-      if (isNaN(d)) d = new Date(dateStr);
-      return isNaN(d) ? '' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
-    }
-
-    function stripHtml(html) {
-      var tmp = document.createElement('div');
-      tmp.innerHTML = html;
-      return (tmp.textContent || tmp.innerText || '').replace(/\s+/g, ' ').trim();
-    }
-
-    function truncate(str, n) {
-      return str.length > n ? str.substr(0, n - 1) + '…' : str;
-    }
-
-    function afficher(items) {
-      items = items.slice(0, MAX_ARTICLES);
-      document.getElementById('articles-loading').style.display = 'none';
-
-      // Dernier article mis en avant
-      var first = items[0];
-      document.getElementById('featured-link').href = first.link;
-      document.getElementById('featured-title').textContent = first.title;
-      document.getElementById('featured-date').textContent = formatDate(first.pubDate);
-      document.getElementById('featured-excerpt').textContent = truncate(stripHtml(first.description), 220);
-
-      if (first.thumbnail) {
-        document.getElementById('featured-img').src = first.thumbnail;
-        document.getElementById('featured-img').alt = first.title;
-        document.getElementById('featured-thumbnail').style.display = 'block';
-      }
-
-      document.getElementById('featured-article').style.display = 'block';
-
-      var featuredEl = document.getElementById('featured-link');
-      featuredEl.addEventListener('mouseenter', function() { this.style.borderColor = 'rgba(184,154,106,0.4)'; });
-      featuredEl.addEventListener('mouseleave', function() { this.style.borderColor = 'rgba(255,255,255,0.1)'; });
-
-      // Articles précédents
-      if (items.length > 1) {
-        var grid = document.getElementById('articles-grid');
-        for (var i = 1; i < items.length; i++) {
-          var item = items[i];
-          var row = document.createElement('a');
-          row.href = item.link;
-          row.target = '_blank';
-          row.rel = 'noopener';
-          row.style.cssText = 'display:flex; justify-content:space-between; align-items:center; gap:2rem; padding:1.1rem 0; border-bottom:1px solid rgba(255,255,255,0.06); text-decoration:none; transition:color 0.3s ease;';
-
-          var title = document.createElement('span');
-          title.textContent = item.title;
-          title.style.cssText = 'font-family:\'Cormorant Garamond\',Georgia,serif; font-size:1rem; color:rgba(245,242,236,0.75); line-height:1.4; flex:1;';
-
-          var date = document.createElement('span');
-          date.textContent = formatDate(item.pubDate);
-          date.style.cssText = 'font-family:\'Jost\',sans-serif; font-size:0.72rem; color:rgba(245,242,236,0.3); white-space:nowrap; flex-shrink:0;';
-
-          row.appendChild(title);
-          row.appendChild(date);
-
-          row.addEventListener('mouseenter', function() {
-            this.querySelector('span').style.color = 'rgba(245,242,236,1)';
-          });
-          row.addEventListener('mouseleave', function() {
-            this.querySelector('span').style.color = 'rgba(245,242,236,0.75)';
-          });
-
-          grid.appendChild(row);
-        }
-        document.getElementById('articles-list').style.display = 'block';
-      }
-    }
-
-    function echec(err) {
-      if (window.console) console.warn('Articles ÆNOVE indisponibles :', err && err.message);
-      document.getElementById('articles-loading').style.display = 'none';
-      document.getElementById('articles-error').style.display = 'block';
-    }
-
-    depuisNetlify()
-      .catch(function (err) {
-        if (window.console) console.warn('Relais Netlify indisponible, essai du secours :', err && err.message);
-        return depuisSecours();
-      })
-      .then(afficher)
-      .catch(echec);
-  })();
-  </script>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container">
-      <div class="contact-inner">
-        <p class="section-label">Prendre contact</p>
-        <h2 class="section-title" data-reveal>Commençons<br>par un échange.</h2>
-        <p>Pas de formulaire interminable, pas de relance commerciale. Un appel découverte gratuit de 20 minutes, en visio, pour comprendre votre besoin et choisir la bonne prestation.</p>
-        <div class="contact-actions" data-reveal>
-          <a href="https://calendly.com/contact-aenove" target="_blank" rel="noopener" class="btn-primary">Réserver mon appel découverte</a>
-          <a href="mailto:contact@aenove.fr" id="btn-email" class="btn-secondary">Écrire par email</a>
-        </div>
-        <div class="contact-details" data-reveal>
-          <p><a href="tel:+33649659614">06 49 65 96 14</a></p>
-          <p style="font-family:var(--sans);font-size:0.85rem;color:var(--ink-soft);">contact&#64;aenove.fr</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer>
     <div class="footer-logo">ÆNOVE</div>
-
-    <p class="footer-legal">
-      <strong style="color:rgba(245,242,236,0.5)">ÆNOVE — Matthieu SKENDZIC</strong><br>
-      Entrepreneur Individuel — Régime micro-BNC<br>
-      SIRET : 994 150 506 00016 — Code APE : 66.19B<br>
-      153 chemin Etxehasia — 64480 Ustaritz
-    </p>
-
-    <p class="footer-legal">
-      <a href="https://www.orias.fr" target="_blank" rel="noopener">ORIAS n° 26003570 — www.orias.fr</a><br>
-      Conseiller en Investissements Financiers, membre de la CNCEF, association professionnelle habilitée par l'AMF (art. L. 541-4 CMF)<br>
-      Assurance RCP : MARKEL INSURANCE SE — Police n° 33300
-    </p>
-
-    <div class="footer-divider"></div>
-
-    <p class="footer-legal">
-      Les informations présentes sur ce site ont un caractère purement informatif et ne constituent pas un conseil en investissement.
-      Tout investissement comporte des risques, dont la perte partielle ou totale du capital investi.
-    </p>
-
-    <p class="footer-legal">
-      Hébergeur : Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, États-Unis<br>
-      (art. 6 III loi LCEN n°2004-575)
-    </p>
-
-    <div class="footer-badge">
-      <a href="https://zeroretro.fr/verification/aenove-ustaritz" target="_blank" rel="noopener" aria-label="Vérifier l'attestation zéro rétro d'ÆNOVE sur ZeroRetro (nouvel onglet)">
-        <img src="https://zeroretro.fr/badge/aenove-ustaritz.svg" alt="Badge ZeroRetro : zéro rétro attesté" width="316" height="44" loading="lazy" />
-      </a>
-    </div>
+    <p class="footer-legal">Matthieu Skendzic, entrepreneur individuel, nom commercial ÆNOVE<br>
+    SIRET 994 150 506 00016 · 153 chemin Etxehasia, 64480 Ustaritz</p>
     <div class="footer-contrat">
-      <a href="/resilier">Résilier votre contrat</a>
       <a href="/renoncer">Renoncer au contrat ici</a>
     </div>
-    <div class="footer-links">
-      <a href="/mentions-legales">Mentions légales</a>
-      <a href="/confidentialite">Politique de confidentialité</a>
-      <a href="/cgv">CGV</a>
-      <a href="/durabilite">Politique de durabilité</a>
-    </div>
-    <p style="font-size:0.65rem;margin-top:1.5rem;color:rgba(245,242,236,0.18)">© 2026 ÆNOVE. Tous droits réservés.</p>
+    <p class="footer-copyright">© 2027 ÆNOVE</p>
   </footer>
 
 <script>
