@@ -1,1 +1,12 @@
-/flux-analyses    https://aenove.substack.com/feed    200
+# Pages retirées après la fin de l'activité (30 décembre 2026) :
+# redirection permanente vers l'accueil.
+/cgv                     /    301
+/cgv.html                /    301
+/durabilite              /    301
+/durabilite.html         /    301
+/resilier                /    301
+/resilier.html           /    301
+/confidentialite         /    301
+/confidentialite.html    /    301
+/mentions-legales        /    301
+/mentions-legales.html   /    301

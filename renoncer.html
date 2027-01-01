@@ -43,7 +43,7 @@
         <p>Si l'exécution de la prestation a commencé à votre demande expresse avant la fin du délai, vous restez redevable d'un montant correspondant au service fourni jusqu'à la communication de votre décision, selon le barème de votre lettre de mission ou des conditions générales de vente.</p>
         <p>Le droit de rétractation ne peut plus être exercé lorsque la prestation a été intégralement exécutée avant la fin du délai, à votre demande expresse et dans les conditions prévues par votre contrat.</p>
         <p>Les sommes qui vous sont dues sont remboursées dans un délai de quatorze jours, par le même moyen de paiement que celui utilisé lors du paiement initial, sauf accord de votre part pour un autre moyen.</p>
-        <p>Vous pouvez aussi utiliser le formulaire type de rétractation qui vous a été remis, par courriel à <a href="mailto:contact@aenove.fr">contact@aenove.fr</a> ou par courrier au 153 chemin Etxehasia, 64480 Ustaritz. Votre délai est expiré ? Vous pouvez <a href="/resilier">résilier votre contrat</a> dans les conditions prévues.</p>
+        <p>Vous pouvez aussi utiliser le formulaire type de rétractation qui vous a été remis, par courriel à <a href="mailto:contact@aenove.fr">contact@aenove.fr</a> ou par courrier au 153 chemin Etxehasia, 64480 Ustaritz.</p>
       </div>
 
       <noscript>
@@ -74,16 +74,8 @@
             </div>
             <div class="champ">
               <label for="prestation">Prestation concernée <span class="obligatoire">*</span></label>
-              <select id="prestation" name="prestation" required data-recap="Prestation concernée">
-                <option value="">Choisissez la prestation</option>
-                <option>Séance Boussole</option>
-                <option>Carte cadeau « Offrir un cap »</option>
-                <option>Conseil ciblé</option>
-                <option>Conseil Sur Mesure</option>
-                <option>Cap Essentiel</option>
-                <option>Cap &amp; Suivi</option>
-                <option>Autre</option>
-              </select>
+              <input type="text" id="prestation" name="prestation" required data-recap="Prestation concernée" />
+              <span class="aide">Telle qu'elle figure sur votre lettre de mission, votre bon de commande ou votre facture.</span>
             </div>
             <div class="champ">
               <label for="date_conclusion">Date de conclusion du contrat (signature ou commande), si vous la connaissez</label>
@@ -92,7 +84,7 @@
             <div class="champ">
               <label for="reference">Référence du contrat, si vous en avez une</label>
               <input type="text" id="reference" name="reference" data-recap="Référence" />
-              <span class="aide">Par exemple le numéro figurant sur votre lettre de mission, votre bon de commande, votre carte cadeau ou votre facture.</span>
+              <span class="aide">Par exemple le numéro figurant sur votre lettre de mission, votre bon de commande ou votre facture.</span>
             </div>
             <div class="champ">
               <label for="email">Adresse électronique <span class="obligatoire">*</span></label>
@@ -137,25 +129,16 @@
   <footer>
     <div class="footer-logo">ÆNOVE</div>
     <p class="footer-legal">ÆNOVE — Matthieu SKENDZIC — Entrepreneur Individuel — Régime micro-BNC<br>
-    SIRET : 994 150 506 00016 — 153 chemin Etxehasia — 64480 Ustaritz<br>
-    <a href="https://www.orias.fr" target="_blank" rel="noopener">ORIAS n° 26003570</a> — membre de la CNCEF, association professionnelle habilitée par l'AMF (art. L. 541-4 CMF)</p>
+    SIRET : 994 150 506 00016 — 153 chemin Etxehasia — 64480 Ustaritz</p>
     <div class="footer-divider"></div>
-    <div class="footer-badge">
-      <a href="https://zeroretro.fr/verification/aenove-ustaritz" target="_blank" rel="noopener" aria-label="Vérifier l'attestation zéro rétro d'ÆNOVE sur ZeroRetro (nouvel onglet)">
-        <img src="https://zeroretro.fr/badge/aenove-ustaritz.svg" alt="Badge ZeroRetro : zéro rétro attesté" width="316" height="44" loading="lazy" />
-      </a>
-    </div>
     <div class="footer-contrat">
-      <a href="/resilier">Résilier votre contrat</a>
       <a href="/renoncer">Renoncer au contrat ici</a>
     </div>
     <div class="footer-links">
-      <a href="/mentions-legales">Mentions légales</a>
-      <a href="/confidentialite">Politique de confidentialité</a>
-      <a href="/cgv">CGV</a>
-      <a href="/durabilite">Politique de durabilité</a>
+      <a href="/#mentions-legales">Mentions légales</a>
+      <a href="/#donnees-personnelles">Données personnelles</a>
     </div>
-    <p style="font-size:0.65rem;margin-top:1.5rem;color:rgba(245,242,236,0.18)">© 2026 ÆNOVE. Tous droits réservés.</p>
+    <p style="font-size:0.65rem;margin-top:1.5rem;color:rgba(245,242,236,0.18)">© 2027 ÆNOVE</p>
   </footer>
 
 <script>

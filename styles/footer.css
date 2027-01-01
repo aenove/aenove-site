@@ -58,7 +58,7 @@ footer {
     color: var(--gold);
 }
 
-/* Bloc « contrat » ajouté au pied de page de toutes les pages */
+/* Lien de rétractation en pied de page */
 .footer-contrat {
     display: flex;
     justify-content: center;
@@ -80,27 +80,4 @@ footer {
 .footer-contrat a:hover,
 .footer-contrat a:focus-visible {
     color: var(--gold-light);
-}
-
-/* Badge ZeroRetro « zéro rétro attesté », présent sur toutes les pages */
-.footer-badge {
-    margin: 1.6rem 0 0.4rem;
-}
-
-.footer-badge a {
-    display: inline-block;
-    line-height: 0;
-    opacity: 0.92;
-    transition: opacity var(--ease);
-}
-
-.footer-badge a:hover,
-.footer-badge a:focus-visible {
-    opacity: 1;
-}
-
-.footer-badge img {
-    width: 316px;
-    max-width: 100%;
-    height: auto;
 }
